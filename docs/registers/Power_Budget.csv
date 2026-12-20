@@ -1,0 +1,8 @@
+"ID","Chapter","Load","Rail_V_nominal","Current_A_measured","Current_A_design","Power_W_design","Status","Notes"
+"PWR-001","02","Total system","12/24","","","","OPEN","Total permitted current and power TBD; AM-002"
+"PWR-002","02","LED port 1","12/24","","","","OPEN","Per-port envelope TBD"
+"PWR-003","02","LED port 2","12/24","","","","OPEN","Per-port envelope TBD"
+"PWR-004","02","LED port 3","12/24","","","","OPEN","Per-port envelope TBD"
+"PWR-005","02","LED port 4","12/24","","","","OPEN","Per-port envelope TBD"
+"PWR-006","02","Logic and peripherals","","","","","OPEN","Determine rail loads after component selection"
+"PWR-007","04","Standby input","","","","","OPEN","Measure after build"

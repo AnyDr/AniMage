@@ -1,0 +1,7 @@
+"Task","Chapter","Core","Priority","Stack_B","Service / deadline","Responsibility","Status"
+"Safety","05","","","","","Supervise protection and request actions","REFERENCE"
+"Control","06","","","","","Sole mutable control state authority","REFERENCE"
+"Telemetry","04","","","","","Acquire, validate and publish measurements","REFERENCE"
+"Render","08","","","","","Calculate scenes and coordinate presentation","REFERENCE"
+"Input/audio","07","","","","","Input and feedback responsibilities, partition TBD","OPEN"
+"Communication","09","","","","","Transport and protocol service responsibilities","OPEN"

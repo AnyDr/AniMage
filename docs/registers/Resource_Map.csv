@@ -1,0 +1,8 @@
+"ID","Chapter","Resource","GPIO","Use","Owner","Interface / limitation","Notes","Status"
+"RES-001","03","DATA outputs","","Four physical concurrent outputs","","Timing and DMA TBD","AM-003","REQUIREMENT"
+"RES-002","03","DATA enable","","Four independent enables","","GPIO/peripheral mapping TBD","AM-003","REQUIREMENT"
+"RES-003","02","Power switch control","","Four independent outputs","","Default OFF requirement","AM-002","REQUIREMENT"
+"RES-004","04","Current measurement","","One analog channel or compatible sensor","","ADC range TBD","AM-004","REQUIREMENT"
+"RES-005","04","Voltage measurement","","One protected ADC channel","","Protection and calibration TBD","AM-004","REQUIREMENT"
+"RES-006","04","1-Wire","","Five external temperature sensors","","One DATA line; timing/pull-up TBD","AM-004","REQUIREMENT"
+"RES-007","04","MCU die temperature","","One internal channel","","Target capability TBD","AM-001","REQUIREMENT"
