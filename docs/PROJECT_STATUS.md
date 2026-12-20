@@ -12,7 +12,7 @@ Level I baseline recorded. Level II conceptual review in progress. Level III and
 - Universal 2D and modular replacement goals recorded.
 - Four parallel physical DATA ports and independent branch power, DATA enable and scene grouping approved.
 - Common 12/24 V DC input, one input current channel, one voltage measurement channel, four individual branch fuses and six temperature channels approved.
-- Documentation structure, three languages, shared registers and engineering-resource tracking agreed.
+- Documentation structure, three languages, shared registers and engineering-resource tracking agreed. Initial human time has been supplied by the owner in the resource workbook; no purchases are recorded.
 
 ## Next step
 
@@ -35,7 +35,6 @@ This is the sole current open-issue list. No separate Open_Issues file is used. 
 | AM-009 | Communication | ENP compatibility and transports, discovery, security, RVH behavior, coexistence |
 | AM-010 | Configuration | Schema, provisioning, update, mapping/validation, versioning and hardware limits |
 | AM-011 | Maintenance | Firmware/configuration/audio update, model storage, OTA/rollback, version compatibility and recovery |
-| AM-012 | Project resources | Confirm human hours for initial planning and document preparation; no purchase evidence recorded |
 
 ## Evidence
 

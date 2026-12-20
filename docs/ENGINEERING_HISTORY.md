@@ -22,4 +22,9 @@ The owner approved a root with three language READMEs and directories only; rule
 
 Sources: [V1.5 status](https://github.com/AnyDr/HoneyComb_1.5/blob/06e815143a8c7654f2afb8fbd7322c27b8da725f/docs/PROJECT_STATUS.md), [V2.0 planning](https://github.com/AnyDr/HoneyComb_1.5/blob/06e815143a8c7654f2afb8fbd7322c27b8da725f/docs/registers/V2_Hardware_Review.md), [HoneyComb history](https://github.com/AnyDr/HoneyComb_1.5/blob/06e815143a8c7654f2afb8fbd7322c27b8da725f/ENGINEERING_HISTORY.md).
 
-Human time for this session remains unconfirmed. No actual purchase is recorded.
+Human time was initially unconfirmed. No actual purchase was recorded.
+
+
+### DEC-005 — Single resource workbook
+
+The owner supplied the reference workbook with the initial time records and approved one named XLSX for each project, with Purchases, Worklog and Analytics only. One row per new date is used for work time; corrections update the existing row. Existing historical period records are preserved. The workbook replaces the separate CSV journals and generator. The former files remain available in Git history. AM-012 is closed for the initial time records.

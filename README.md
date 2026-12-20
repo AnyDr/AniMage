@@ -14,7 +14,7 @@ The project is at the concept/design stage. No AniMage firmware or hardware has 
 - [Conceptual design](Design_Development/README.md)
 - [Detailed design and implementation plan](Build_Development/README.md)
 - [Engineering history](docs/ENGINEERING_HISTORY.md)
-- [Resources](docs/PROJECT_RESOURCES.xlsx)
+- [Resources](docs/AniMage_PROJECT_RESOURCES.xlsx)
 - [Project rules](docs/AGENTS.md)
 
 Origins: [HoneyComb V1.0](https://github.com/AnyDr/honeycomb_lamp/tree/cecabdc0617285f68273a8c664d41b6fb45b5958) and [HoneyComb V1.5](https://github.com/AnyDr/HoneyComb_1.5/tree/06e815143a8c7654f2afb8fbd7322c27b8da725f), including its [V2.0 planning](https://github.com/AnyDr/HoneyComb_1.5/blob/06e815143a8c7654f2afb8fbd7322c27b8da725f/docs/registers/V2_Hardware_Review.md).

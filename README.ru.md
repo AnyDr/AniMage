@@ -14,7 +14,7 @@ AniMage (Animation + Mage, «Маг анимаций») — модульный �
 - [Концептуальное проектирование](Design_Development/README.md)
 - [Детальное проектирование и план реализации](Build_Development/README.md)
 - [Инженерная история](docs/ENGINEERING_HISTORY.md)
-- [Ресурсы](docs/PROJECT_RESOURCES.xlsx)
+- [Ресурсы](docs/AniMage_PROJECT_RESOURCES.xlsx)
 - [Правила проекта](docs/AGENTS.md)
 
 Происхождение: [HoneyComb V1.0](https://github.com/AnyDr/honeycomb_lamp/tree/cecabdc0617285f68273a8c664d41b6fb45b5958), [HoneyComb V1.5](https://github.com/AnyDr/HoneyComb_1.5/tree/06e815143a8c7654f2afb8fbd7322c27b8da725f) и [решения V2.0](https://github.com/AnyDr/HoneyComb_1.5/blob/06e815143a8c7654f2afb8fbd7322c27b8da725f/docs/registers/V2_Hardware_Review.md).
